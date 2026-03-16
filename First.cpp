@@ -2,6 +2,6 @@
 using namespace std;
 
 int main(){
-cout<<"Hello World ";
-cout<<"Hello coder Army";
+cout<<"Hello World "<<endl;
+cout<<3*2;
 };
