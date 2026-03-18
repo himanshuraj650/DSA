@@ -1,7 +1,8 @@
 #include<iostream>
 using namespace std;
-
 int main(){
-cout<<"Hello World "<<endl;
-cout<<3*2;
+    int a,b; //variable declaration
+    a=10;
+    b=20;
+    cout<<a+b;
 };
